@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "repository": "taigikeyboard/fonts",
   "notes": [
-    "The repository root LICENSE is MIT for repository metadata and documentation only.",
-    "Font binaries under fonts/ are not MIT licensed. Check each font directory's LICENSE.txt."
+    "The repository root LICENSE is Apache-2.0 for repository metadata and documentation only.",
+    "Font binaries under fonts/ are not Apache-2.0 licensed. Check each font directory's LICENSE.txt."
   ],
   "fonts": [
     {

@@ -1,6 +1,6 @@
-The root `LICENSE` in this repository is MIT for repository-level documentation and metadata only.
+The root `LICENSE` in this repository is Apache-2.0 for repository-level documentation and metadata only.
 
-The actual font binaries in `fonts/` are not MIT licensed.
+The actual font binaries in `fonts/` are not Apache-2.0 licensed.
 
 Use the license file bundled inside each font directory:
 
