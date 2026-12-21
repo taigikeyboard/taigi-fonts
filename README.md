@@ -4,9 +4,9 @@ This repository contains converted font assets for TaigiKeyboard.
 
 ## License Boundary
 
-The repository root [LICENSE](LICENSE) is MIT, but it applies only to the repository metadata and documentation files in this repository.
+The repository root [LICENSE](LICENSE) is Apache-2.0, but it applies only to the repository metadata and documentation files in this repository.
 
-The font files under [fonts/](fonts) are **not MIT licensed**. Each font directory includes its own `LICENSE.txt` and `SOURCE.txt`, and those upstream font licenses control use, redistribution, modification, and attribution requirements for the font files.
+The font files under [fonts/](fonts) are **not Apache-2.0 licensed**. Each font directory includes its own `LICENSE.txt` and `SOURCE.txt`, and those upstream font licenses control use, redistribution, modification, and attribution requirements for the font files.
 
 ## Layout
 
